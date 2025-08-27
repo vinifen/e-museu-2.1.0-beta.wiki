@@ -24,7 +24,8 @@ git commit -m "✨ feat: example for a feature commit"
 
 ## Pull Resquests
 
-Template:
+#### Template:
+
 ```template
 # 🔖 Pull Request
 
