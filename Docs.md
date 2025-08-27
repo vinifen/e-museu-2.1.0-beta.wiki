@@ -43,6 +43,13 @@ git commit -m "✨ feat: example for a feature commit"
 
 - **hours**
 ```
+## Branch
+
+#### Example:
+
+```branch
+@vinifen/feat/create-example
+```
 
 
 
