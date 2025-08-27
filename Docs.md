@@ -48,7 +48,7 @@ git commit -m "✨ feat: example for a feature commit"
 #### Example:
 
 ```branch
-@vinifen/feat/create-example
+git checkout -b @vinifen/feat/create-example
 ```
 
 
