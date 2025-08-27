@@ -1,6 +1,6 @@
 # Gitflow Documentation
 
-## Tasks
+## 📋 Tasks
 
 - ✨ feat: → A new feature or functionality added to the project.
 - 🔧 fix: → A bug fix or error correction in the codebase.
@@ -13,7 +13,7 @@
 - 🧪 test: → Adding or updating tests to improve coverage and reliability.
 - 🚧 wip: → A temporary commit marking work in progress, not ready for merge.
 
-## Commits
+## 📥 Commits
 
 Commits MUST have the emoji and its corresponding task written with a space, followed by a colon (:), plus a space, along with the message. The commit should be as brief as possible and should be ALL in LOWERCASE.
 
@@ -22,7 +22,7 @@ Commits MUST have the emoji and its corresponding task written with a space, fol
 git commit -m "✨ feat: example for a feature commit"
 ```
 
-## Pull Resquests
+## 🔀 Pull Resquests
 
 #### Template:
 
@@ -50,6 +50,6 @@ git commit -m "✨ feat: example for a feature commit"
 ```branch
 git checkout -b @vinifen/feat/create-example
 ```
-## Issues
+## 📎 Issues
 
 
