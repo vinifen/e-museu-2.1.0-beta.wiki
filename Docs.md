@@ -43,7 +43,7 @@ git commit -m "✨ feat: example for a feature commit"
 
 - **hours**
 ```
-## Branches
+## 🌿 Branches
 
 #### Example:
 
