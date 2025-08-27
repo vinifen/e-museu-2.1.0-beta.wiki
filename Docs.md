@@ -21,3 +21,24 @@ Commits MUST have the emoji and its corresponding task written with a space, fol
 ```bash
 git commit -m "✨ feat: example for a feature commit"
 ```
+
+## Pull Resquests
+
+Template:
+``
+# 🔖 Pull Request
+
+### **Related Issues:** #ISSUE_NUMBER
+
+## ✨ What was done:
+
+
+### 🛠 Type of change:
+
+- **INFRA, BUG FIX, FEATURE, REFACTOR, DOCUMENTATION, HOT FIX**
+
+
+### ⏳ Hours spent
+
+- **hours**
+``
