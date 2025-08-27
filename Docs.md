@@ -25,7 +25,7 @@ git commit -m "✨ feat: example for a feature commit"
 ## Pull Resquests
 
 Template:
-``
+```bash
 # 🔖 Pull Request
 
 ### **Related Issues:** #ISSUE_NUMBER
@@ -41,4 +41,4 @@ Template:
 ### ⏳ Hours spent
 
 - **hours**
-``
+```
