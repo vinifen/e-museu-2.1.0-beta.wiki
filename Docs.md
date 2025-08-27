@@ -27,7 +27,7 @@ git commit -m "✨ feat: example for a feature commit"
 #### Template:
 
 ```template
-# 🔖 Pull Request
+# 🔖 Pull Requests
 
 ### **Related Issues:** #ISSUE_NUMBER
 
@@ -43,13 +43,13 @@ git commit -m "✨ feat: example for a feature commit"
 
 - **hours**
 ```
-## Branch
+## Branches
 
 #### Example:
 
 ```branch
 git checkout -b @vinifen/feat/create-example
 ```
-
+## Issues
 
 
