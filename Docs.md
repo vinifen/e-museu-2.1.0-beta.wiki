@@ -38,7 +38,7 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 # 🔖_Pull_Request_Title
 
 ### Related Issue: #ISSUE_NUMBER
-<!-- Use N/A if no issue -->
+<!-- Use: "Related Issue: N/A" if no issue -->
 
 ## 🔄 Change Overview
 
