@@ -51,8 +51,6 @@ git commit -m "✨ feat: example for a feature commit"
 ### 📝 Additional notes
 <!-- Any extra context, screenshots, or information for the reviewer -->
 - Nothing
-
-
 ```
 ## Branches
 
