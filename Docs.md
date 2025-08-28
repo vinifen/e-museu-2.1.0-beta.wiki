@@ -29,7 +29,7 @@ git commit -m "✨ feat: example for a feature commit"
 #### Template:
 
 
-```template
+```pr_template
 # 🔖_Pull_Request_Title
 
 <!-- Use N/A if no issue -->
