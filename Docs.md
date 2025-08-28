@@ -7,7 +7,7 @@
 - 🎨 style: → Code style changes (formatting, indentation, spacing) with no logic impact.
 - 📖 docs: → Documentation updates (README, comments, guides, API docs).
 - ♻️ refactor: → Code restructuring or cleanup without changing behavior.
-- 🚀 perf: → A code change that improves performance.
+- 🚀 perf: → Code change that improves performance.
 - ⚙️ chore: → Maintenance tasks (dependencies, configs, CI/CD, build scripts).
 - 🔥 hotfix: → An urgent and critical fix, usually applied directly to production.
 - 🏗️ infra: → Infrastructure or environment changes (servers, Docker, pipelines).
