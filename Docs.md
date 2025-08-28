@@ -37,7 +37,7 @@ git commit -m "✨ feat: example for a feature commit"
 
 ### ✨ Summary of changes:
 <!-- Briefly describe what was done and why, preferably in bullet points -->
-- An example was made here.
+- nothing_to_say
 
 ### 🛠 Type of change:
 <!-- Select one or two that apply -->
