@@ -30,25 +30,24 @@ git commit -m "✨ feat: example for a feature commit"
 ```template
 # 🔖 Pull Request
 
-<!-- Related Issue -->
-### Related Issue: <!-- #ISSUE_NUMBER -->
+### Related Issue: #ISSUE_NUMBER
 
 ## 🔄 Change Overview
 
-### ✨ Summary of changes
+### ✨ Summary of changes:
 <!-- Briefly describe what was done and why -->
 - An example was made here.
 
-### 🛠 Type of change
+### 🛠 Type of change:
 <!-- Select one or two that apply -->
 <!-- Examples: FEAT → New feature, FIX → Bug fix -->
 - **FEAT**
 
-### ⏳ Time spent
+### ⏳ Time spent:
 <!-- Approximate hours spent -->
 - **X HOURS** (approximate)
 
-### 📝 Additional notes
+### 📝 Additional notes:
 <!-- Any extra context, screenshots, or information for the reviewer -->
 - Nothing
 ```
