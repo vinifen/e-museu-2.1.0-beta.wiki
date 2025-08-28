@@ -31,7 +31,7 @@ git commit -m "✨ feat: example for a feature commit"
 # 🔖 Pull Request
 
 <!-- Related Issue -->
-**Related Issue:** <!-- #ISSUE_NUMBER -->
+### Related Issue: <!-- #ISSUE_NUMBER -->
 
 ## 🔄 Change Overview
 
@@ -52,6 +52,7 @@ git commit -m "✨ feat: example for a feature commit"
 <!-- Any extra context, screenshots, or information for the reviewer -->
 - Nothing
 ```
+
 ## Branches
 
 #### Example:
