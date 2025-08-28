@@ -60,6 +60,7 @@ git commit -m "✨ feat: example for a feature commit"
 - [ ] Removed unnecessary comments, debug statements and dev artifacts
 - [ ] Related issues, labels, and PR links established; PR title OK
 ```
+## Issues
 
 ## Branches
 
@@ -70,6 +71,5 @@ git checkout -b @vinifen/1/feat/create-example
 ```
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
 
-## Issues
 
 
