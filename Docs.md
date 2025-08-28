@@ -17,7 +17,7 @@
 
 ## Commits
 
-Commits MUST have the emoji and its corresponding task written with a space, followed by a colon (:), plus a space, along with the message. The commit should be as brief as possible and should be ALL in LOWERCASE.
+Commits must begin with the task emoji, a space, a colon (:), another space, and a short message in all lowercase.
 
 #### Examples:
 ```commit_example_1
