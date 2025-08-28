@@ -27,6 +27,9 @@ git commit -m "✨ feat: example for a feature commit"
 
 ## Pull Resquests
 
+HOTFIX and RELEASE pull resquest must include the version that will be updated.
+
+
 #### Template:
 
 
