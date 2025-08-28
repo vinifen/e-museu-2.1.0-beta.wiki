@@ -57,34 +57,6 @@ git commit -m "✨ feat: example for a feature commit"
 - [ ] Tests and documentation updated or added if applicable
 - [ ] Removed unnecessary comments, debug statements and dev artifacts
 - [ ] Related issues, labels, and PR links established; PR title OK
-# 🔖_PULL_REQUEST_NAME_AND_EMOJI
-
-### Related Issue: #ISSUE_NUMBER
-
-## 🔄 Change Overview
-
-### ✨ Summary of changes:
-<!-- Briefly describe what was done and why, preferably in bullet points -->
-- An example was made here.
-
-### 🛠 Type of change:
-<!-- Select one or two that apply -->
-- **FEAT** -> New feature
-
-### ⏳ Time spent:
-- **X HOURS** (approximate)
-
-### 📝 Additional notes:
-<!-- Any extra context, screenshots, or information for the reviewer -->
-- N/A
-
-## ✅ PR Checklist
-- [ ] No sensitive information (passwords, API keys, secrets) exposed
-- [ ] All tests run and pass successfully (unit, e2e, lint, etc.)
-- [ ] Code compiles and runs without errors
-- [ ] Tests and documentation updated or added if applicable
-- [ ] Removed unnecessary comments, debug statements and dev artifacts
-- [ ] Related issues, labels, and PR links established; PR title OK
 ```
 
 ## Branches
