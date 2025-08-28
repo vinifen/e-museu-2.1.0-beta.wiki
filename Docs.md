@@ -9,7 +9,7 @@
 - ♻️ refactor: → Code restructuring or cleanup without changing behavior.
 - 🚀 perf: → Code change that improves performance.
 - ⚙️ chore: → Maintenance tasks (dependencies, configs, CI/CD, build scripts).
-- 🔥 hotfix: → An urgent and critical fix, usually applied directly to production.
+- 🔥 hotfix: An urgent fix, usually applied directly to production; must update version.
 - 🏗️ infra: → Infrastructure or environment changes (servers, Docker, pipelines).
 - 🧪 test: → Adding or updating tests to improve coverage and reliability.
 - 🚧 wip: → A temporary commit marking work in progress, not ready for merge.
@@ -19,9 +19,12 @@
 
 Commits MUST have the emoji and its corresponding task written with a space, followed by a colon (:), plus a space, along with the message. The commit should be as brief as possible and should be ALL in LOWERCASE.
 
-#### Example:
+#### Examples:
 ```bash
 git commit -m "✨ feat: example for a feature commit"
+```
+```bash
+🔥 hotfix: example for hotfix; to v1.1
 ```
 
 ## Pull Resquests
