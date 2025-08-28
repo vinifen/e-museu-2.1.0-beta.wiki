@@ -12,6 +12,7 @@
 - 🏗️ infra: → Infrastructure or environment changes (servers, Docker, pipelines).
 - 🧪 test: → Adding or updating tests to improve coverage and reliability.
 - 🚧 wip: → A temporary commit marking work in progress, not ready for merge.
+- 🔖 release: → 
 
 ## Commits
 
