@@ -73,7 +73,7 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 # 📝_Issue_Title
 
 ### Related PR / Task: #PR_NUMBER_OR_TASK
-<!-- Use: "Related PR / Task: N/A" if no related PR yet -->
+<!-- Use: "Related PR / Task: N/A" if no related PR -->
 
 ## 🔄 Overview
 
