@@ -20,10 +20,10 @@
 Commits MUST have the emoji and its corresponding task written with a space, followed by a colon (:), plus a space, along with the message. The commit should be as brief as possible and should be ALL in LOWERCASE.
 
 #### Examples:
-```bash
+```commit_example_1
 git commit -m "✨ feat: example for a feature commit"
 ```
-```bash
+```commit_example_2
 🔥 hotfix: example for hotfix; to v1.1
 ```
 
