@@ -29,8 +29,9 @@ git commit -m "✨ feat: example for a feature commit"
 
 
 ```template
-# 🔖_PULL_REQUEST_NAME_AND_EMOJI
+# 🔖_Pull_Request_Title
 
+<!-- Use N/A if no issue -->
 ### Related Issue: #ISSUE_NUMBER
 
 ## 🔄 Change Overview
