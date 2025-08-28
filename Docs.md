@@ -1,6 +1,6 @@
 # Gitflow Documentation
 
-## Tasks
+## Types of Changes
 
 - ✨ feat: → A new feature or functionality added to the project.
 - 🔧 fix: → A bug fix or error correction in the codebase.
