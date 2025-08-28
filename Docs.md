@@ -25,9 +25,10 @@ git commit -m "✨ feat: example for a feature commit"
 ```
 
 
-## Pull Resquests
+## Pull Requests
 
-HOTFIX and RELEASE pull resquest must include the version that will be updated.
+HOTFIX and RELEASE pull requests must include the version that will be updated in the commit message.  
+Pull requests to the main branch must always be done as a normal pull request, without squash or rebase.
 
 
 #### Template:
