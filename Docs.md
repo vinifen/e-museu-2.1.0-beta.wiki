@@ -29,7 +29,6 @@ git commit -m "✨ feat: example for a feature commit"
 
 
 ```template
-
 # 🔖_PULL_REQUEST_NAME_AND_EMOJI
 
 ### Related Issue: #ISSUE_NUMBER
@@ -86,7 +85,6 @@ git commit -m "✨ feat: example for a feature commit"
 - [ ] Tests and documentation updated or added if applicable
 - [ ] Removed unnecessary comments, debug statements and dev artifacts
 - [ ] Related issues, labels, and PR links established; PR title OK
-
 ```
 
 ## Branches
