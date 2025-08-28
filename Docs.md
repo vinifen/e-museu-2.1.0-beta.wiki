@@ -23,6 +23,7 @@ Commits must begin with the task emoji, a space, a colon (:), another space, and
 ```commit_example_1
 git commit -m "✨ feat: example for a feature commit"
 ```
+HOTFIX and RELEASE commits must include the version that will be updated.
 ```commit_example_2
 🔥 hotfix: example for hotfix; to v1.1
 ```
