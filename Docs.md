@@ -90,12 +90,6 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 
 ### 📝 Additional Notes:
 - N/A
-
-## ✅ Issue Checklist
-- [ ] Title is clear and descriptive  
-- [ ] Description and steps are understandable  
-- [ ] Related PR / Task linked  
-- [ ] Labels, milestone, assignees, etc., applied (feature, bug, refactor, enhancement, etc.)
 ```
 
 ## Branches
