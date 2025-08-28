@@ -70,7 +70,7 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 #### Template:
 
 ```issue_template
-# 📝 _Issue_Title
+# 📝_Issue_Title
 
 ### Related PR / Task: #PR_NUMBER_OR_TASK
 <!-- Use: "Related PR / Task: N/A" if no related PR yet -->
