@@ -19,16 +19,11 @@
 
 Commits must begin with the task emoji, a space, a colon (:), another space, and a short message in all lowercase.
 
-HOTFIX and RELEASE commits must include the version that will be updated.
-
 #### Examples:
-```commit_example_1
+```commit_example
 git commit -m "✨ feat: example for a feature commit"
 ```
 
-```commit_example_2
-git commit -m "🔥 hotfix: example for hotfix; to v1.1"
-```
 
 ## Pull Resquests
 
