@@ -2,10 +2,10 @@
 
 ## Types of Changes
 
-- ✨ feat: -> A new feature or functionality added to the project.
-- 🔧 fix: -> A bug fix or error correction in the codebase.
-- 🎨 style: -> Code style changes (formatting, indentation, spacing) with no logic impact.
-- 📖 docs: -> Documentation updates (README, comments, guides, API docs).
+- ✨ feat: A new feature or functionality added to the project.
+- 🔧 fix: A bug fix or error correction in the codebase.
+- 🎨 style: Code style changes (formatting, indentation, spacing) with no logic impact.
+- 📖 docs: Documentation updates (README, comments, guides, API docs).
 - ♻️ refactor: → Code restructuring or cleanup without changing behavior.
 - ⚙️ chore: → Maintenance tasks (dependencies, configs, CI/CD, build scripts).
 - 🔥 hotfix: → An urgent and critical fix, usually applied directly to production.
