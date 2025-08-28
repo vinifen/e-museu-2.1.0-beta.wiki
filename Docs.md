@@ -28,7 +28,7 @@ git commit -m "✨ feat: example for a feature commit"
 ## Pull Requests
 
 HOTFIX and RELEASE pull requests must include the version that will be updated in the commit message.  
-Pull requests to the main branch must always be done as a normal pull request, without squash or rebase.
+Pull requests to the MAIN branch must always be done as a normal pull request, without squash or rebase.
 
 
 #### Template:
