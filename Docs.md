@@ -67,6 +67,37 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 ```
 ## Issues
 
+#### Template:
+
+```issue_template
+# 📝 _Issue_Title
+
+### Related PR / Task: #PR_NUMBER_OR_TASK
+<!-- Use: "Related PR / Task: N/A" if no related PR yet -->
+
+## 🔄 Overview
+
+### ✨ Description / Context:
+<!-- Any details, context, or notes to help understand the work -->
+- nothing_to_say
+
+### 🛠 Implementation / Steps:
+<!-- For bugs: steps to reproduce; for features/refactors: hints or guidance -->
+- nothing_to_say
+
+### ⏳ Estimated Time:
+- **X HOURS** (approximate)
+
+### 📝 Additional Notes:
+- N/A
+
+## ✅ Issue Checklist
+- [ ] Title is clear and descriptive  
+- [ ] Description and steps are understandable  
+- [ ] Related PR / Task linked  
+- [ ] Labels, milestone, assignees, etc., applied (feature, bug, refactor, enhancement, etc.)
+```
+
 ## Branches
 
 #### Example:
