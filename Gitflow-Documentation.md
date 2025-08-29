@@ -11,12 +11,12 @@ Commit types with emojis to indicate the purpose of a change in commits, pull re
 - ♻️ refactor: - Code restructuring or cleanup without changing behavior.
 - 🚀 perf: - Code change that improves performance.
 - ⚙️ chore: - Maintenance tasks (dependencies, configs, CI/CD, build scripts).
-- 🔥 hotfix: - An urgent fix, usually applied directly to production; must update version.
 - 🏗️ infra: - Infrastructure or environment changes (servers, Docker, pipelines).
 - 🧪 test: - Adding or updating tests to improve coverage and reliability.
 - 📈 enhancement: Incremental improvements to existing functionality (not a new feature).
 - 🚧 wip: - A temporary commit marking work in progress, not ready for merge.
 - 🔖 release: - Preparation for a new release, including version bump and changelog update.
+- 🔥 hotfix: - An urgent fix, usually applied directly to production; must update version.
 
 ## Commits
 
