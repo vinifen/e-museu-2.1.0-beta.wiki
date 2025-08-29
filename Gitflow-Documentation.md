@@ -135,11 +135,11 @@ git checkout main
 ```
 
 ```branch
-git checkout -b hotfix/1/fix-example-v1.0.1
+git checkout -b hotfix/1/fix-example-v1.1
 ```
 
 ```branch
-git checkout -b release/1/v1.1.0
+git checkout -b release/1/v1.2
 ```
 
 ```branch
