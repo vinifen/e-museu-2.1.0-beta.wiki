@@ -57,7 +57,7 @@ Pull request to DEVELOP branch generally should be squash.
 
 ### 🛠 Type of change:
 <!-- Select one or two that apply -->
-- **FEAT** - New feature
+- **TYPE**
 
 ### ⏳ Time spent:
 - **X HOURS** (approximate)
