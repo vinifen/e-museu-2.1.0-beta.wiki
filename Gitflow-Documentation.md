@@ -171,6 +171,36 @@ assignees: ["dxf"]
 - N/A
 ```
 
+```Suggestion Title:
+[SUGGESTION] A suggestion example
+```
+
+```Suggestion Template:
+---
+name: "💡 Suggestion"
+about: "Template for sharing ideas or suggestions for improvement"
+title: "[suggestion] "
+labels: ["suggestion"]
+assignees: []
+---
+
+# 💡 Issue_Title
+
+### ✨ Description / Context:
+<!-- Any details, context, or notes to help understand the suggestion -->
+- nothing_to_say
+
+### 🎯 Why is this useful:
+<!-- Explain why this would be helpful or beneficial -->
+- nothing_to_say
+
+### 📝 Additional Notes:
+- N/A
+
+### 🔗 Related: 
+<!-- List other issues or PRs that are dependencies of this task -->
+- N/A
+```
 
 
 ## Branches
