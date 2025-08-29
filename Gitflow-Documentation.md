@@ -31,7 +31,7 @@ HOTFIX and RELEASE pull requests must include the version that will be updated i
 Pull requests to the MAIN branch must always be done as a normal pull request, without squash or rebase.
 Pull request to DEVELOP branch generally should be squash.
 
-**Tittle example**
+**Title example:**
 
 ```pr_title_example
 ✨ feat: example for a feature pull request
