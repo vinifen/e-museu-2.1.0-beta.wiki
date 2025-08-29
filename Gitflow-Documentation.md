@@ -171,7 +171,7 @@ assignees: ["dxf"]
 - N/A
 ```
 
-**Suggestion Title**
+**Suggestion Title:**
 
 ```suggestion_title:
 [SUGGESTION] A suggestion example
