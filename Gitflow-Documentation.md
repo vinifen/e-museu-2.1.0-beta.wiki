@@ -9,7 +9,7 @@
 - ♻️ refactor: → Code restructuring or cleanup without changing behavior.
 - 🚀 perf: → Code change that improves performance.
 - ⚙️ chore: → Maintenance tasks (dependencies, configs, CI/CD, build scripts).
-- 🔥 hotfix: An urgent fix, usually applied directly to production; must update version.
+- 🔥 hotfix: → An urgent fix, usually applied directly to production; must update version.
 - 🏗️ infra: → Infrastructure or environment changes (servers, Docker, pipelines).
 - 🧪 test: → Adding or updating tests to improve coverage and reliability.
 - 🚧 wip: → A temporary commit marking work in progress, not ready for merge.
