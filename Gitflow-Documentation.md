@@ -96,6 +96,8 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 
 #### Example:
 
+![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
+
 ```branch
 git checkout main
 ```
@@ -111,8 +113,6 @@ git checkout develop
 git checkout -b @vinifen/1/feat/create-example
 ```
 
-
-![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
 
 
 
