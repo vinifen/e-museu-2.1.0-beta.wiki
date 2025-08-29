@@ -2,11 +2,7 @@
 
 ## Types of Changes
 
-### Description:
-
 Commit types with emojis to indicate the purpose of a change in commits, pull requests, or version control history, making it easier to understand the context of each update at a glance.
-
-### Types:
 
 - ✨ feat: - A new feature or functionality added to the project.
 - 🔧 fix: - A bug fix or error correction in the codebase.
@@ -23,10 +19,9 @@ Commit types with emojis to indicate the purpose of a change in commits, pull re
 
 ## Commits
 
-### Description:
 Commits must begin with the task emoji, a space, a colon (:), another space, and a short message in all lowercase.
 
-#### Examples:
+- **Examples:**
 ```commit_example
 git commit -m "✨ feat: example for a feature commit"
 ```
