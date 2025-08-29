@@ -19,7 +19,7 @@ Commit types with emojis to indicate the purpose of a change in commits, pull re
 
 Commits must begin with the task emoji, a space, a colon (:), another space, and a short message in all lowercase.
 
-**Example:**
+**example:**
 ```commit_example
 git commit -m "✨ feat: example for a feature commit"
 ```
@@ -31,13 +31,13 @@ HOTFIX and RELEASE pull requests must include the version that will be updated i
 Pull requests to the MAIN branch must always be done as a normal pull request, without squash or rebase.
 Pull request to DEVELOP branch generally should be squash.
 
-**Title example:**
+**title example:**
 
 ```pr_title_example
 ✨ feat: example for a feature pull request
 ```
 
-**Template:**
+**template:**
 
 
 ```pr_template
@@ -73,7 +73,7 @@ Pull request to DEVELOP branch generally should be squash.
 ```
 ## Issues
 
-**Template:**
+**template:**
 
 ```issue_template
 # 📝_Issue_Title
@@ -100,7 +100,7 @@ Pull request to DEVELOP branch generally should be squash.
 
 ## Branches
 
-**Example:**
+**example:**
 
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
 
