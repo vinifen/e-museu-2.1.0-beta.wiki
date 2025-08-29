@@ -109,8 +109,13 @@ Pull request to DEVELOP branch generally should be squash.
 ```branch
 git checkout main
 ```
+
 ```branch
-git checkout -b hotfix/1/fix-example
+git checkout -b release/1/v-1.0
+```
+
+```branch
+git checkout -b hotfix/1/fix-example-v-1.1
 ```
 
 ```branch
