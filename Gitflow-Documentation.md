@@ -110,7 +110,7 @@ Pull request to DEVELOP branch generally should be squash.
 git checkout main
 ```
 ```branch
-git checkout -b @vinifen/2/hotfix/fix-example
+git checkout -b hotfix/1/fix-example
 ```
 
 ```branch
@@ -118,7 +118,7 @@ git checkout develop
 ```
 
 ```branch
-git checkout -b @vinifen/1/feat/create-example
+git checkout -b @vinifen/feat/2/create-example
 ```
 
 
