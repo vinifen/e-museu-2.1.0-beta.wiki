@@ -128,6 +128,8 @@ assignees: ["dxf"]
 [BUG] Add new user functionality
 ``` 
 
+**Bug Template:**
+
 ```2_bug_report.md
 ---
 name: "🐛 Bug Report"
