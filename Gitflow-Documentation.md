@@ -8,18 +8,18 @@ These are the types of changes with their respective emojis that should be used 
 
 ### Types:
 
-- ✨ feat: → A new feature or functionality added to the project.
-- 🔧 fix: → A bug fix or error correction in the codebase.
-- 🎨 style: → Code style changes (formatting, indentation, spacing) with no logic impact.
-- 📖 docs: → Documentation updates (README, comments, guides, API docs).
-- ♻️ refactor: → Code restructuring or cleanup without changing behavior.
-- 🚀 perf: → Code change that improves performance.
-- ⚙️ chore: → Maintenance tasks (dependencies, configs, CI/CD, build scripts).
-- 🔥 hotfix: → An urgent fix, usually applied directly to production; must update version.
-- 🏗️ infra: → Infrastructure or environment changes (servers, Docker, pipelines).
-- 🧪 test: → Adding or updating tests to improve coverage and reliability.
-- 🚧 wip: → A temporary commit marking work in progress, not ready for merge.
-- 🔖 release: → Preparation for a new release, including version bump and changelog update.
+- ✨ feat: - A new feature or functionality added to the project.
+- 🔧 fix: - A bug fix or error correction in the codebase.
+- 🎨 style: - Code style changes (formatting, indentation, spacing) with no logic impact.
+- 📖 docs: - Documentation updates (README, comments, guides, API docs).
+- ♻️ refactor: - Code restructuring or cleanup without changing behavior.
+- 🚀 perf: - Code change that improves performance.
+- ⚙️ chore: - Maintenance tasks (dependencies, configs, CI/CD, build scripts).
+- 🔥 hotfix: - An urgent fix, usually applied directly to production; must update version.
+- 🏗️ infra: - Infrastructure or environment changes (servers, Docker, pipelines).
+- 🧪 test: - Adding or updating tests to improve coverage and reliability.
+- 🚧 wip: - A temporary commit marking work in progress, not ready for merge.
+- 🔖 release: - Preparation for a new release, including version bump and changelog update.
 
 ## Commits
 
@@ -54,7 +54,7 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 
 ### 🛠 Type of change:
 <!-- Select one or two that apply -->
-- **FEAT** -> New feature
+- **FEAT** - New feature
 
 ### ⏳ Time spent:
 - **X HOURS** (approximate)
