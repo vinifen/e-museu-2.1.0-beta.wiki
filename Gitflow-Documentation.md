@@ -76,6 +76,10 @@ Pull request to DEVELOP branch generally should be squash.
 ```
 ## Issues
 
+Issues are used to request a task and to report problems or bugs that may exist.
+
+We have two types of issues, one to request tasks and another to report errors/bugs/any problem.
+
 
 
 **Title Example:**
