@@ -97,20 +97,20 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 #### Example:
 
 ```branch
-git checkout -b @vinifen/1/feat/create-example
+git checkout main
 ```
-
 ```branch
 git checkout -b @vinifen/2/hotfix/fix-example
 ```
 
 ```branch
-git checkout main
+git checkout develop
 ```
 
 ```branch
-git checkout -b development
+git checkout -b @vinifen/1/feat/create-example
 ```
+
 
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
 
