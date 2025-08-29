@@ -80,7 +80,7 @@ Issues are used to request a task and to report problems or bugs that may exist.
 
 We have two types of issues, one to request tasks and another to report errors/bugs/any problem.
 
-**Task Development Example:**
+**Task Development Title Example:**
 
 ```issue_title_example
 Add new user functionality
