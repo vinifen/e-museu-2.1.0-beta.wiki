@@ -80,14 +80,13 @@ Issues are used to request a task and to report problems or bugs that may exist.
 
 We have two types of issues, one to request tasks and another to report errors/bugs/any problem.
 
+- Task Development Example:
 
-
-**Task Development Template (1_development_task.md):**
-
-- title:
 ```issue_title_example
 Add new user functionality
 ``` 
+
+**Task Development Template (1_development_task.md):**
 
 ```1_development_task.md
 ---
