@@ -102,7 +102,7 @@ Pull request to DEVELOP branch generally should be squash.
 
 ## Branches
 
-![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
+![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756429136/gitflow-e-museu_glhfyg.png)
 
 **Example:**
 
