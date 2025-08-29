@@ -128,7 +128,7 @@ Pull request to DEVELOP branch generally should be squash.
 
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756429136/gitflow-e-museu_glhfyg.png)
 
-**Example:**
+**Examples:**
 
 ```branch
 git checkout main
@@ -148,6 +148,10 @@ git checkout develop
 
 ```branch
 git checkout -b @vinifen/feat/2/create-example
+```
+
+```branch
+git checkout -b @vinifen/fix/3/fix-example
 ```
 
 
