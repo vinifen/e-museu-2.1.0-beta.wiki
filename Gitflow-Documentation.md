@@ -79,7 +79,7 @@ Pull request to DEVELOP branch generally should be squash.
 **Title Example:**
 
 ```issue_title_example
-♻️ Refactor user creation
+♻️ Refactor User Creation
 ``` 
 
 **Template:**
