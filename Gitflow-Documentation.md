@@ -4,7 +4,7 @@
 
 ### Description:
 
-These are the types of changes with their respective emojis that should be used in commits, pull requests, or anything that indicates a type of change.
+Commit types with emojis to indicate the purpose of a change in commits, pull requests, or version control history.
 
 ### Types:
 
