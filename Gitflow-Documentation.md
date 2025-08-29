@@ -21,7 +21,7 @@ Commit types with emojis to indicate the purpose of a change in commits, pull re
 
 Commits must begin with the task emoji, a space, a colon (:), another space, and a short message in all lowercase.
 
-**example:**
+**EXAMPLE:**
 ```commit_example
 git commit -m "✨ feat: example for a feature commit"
 ```
