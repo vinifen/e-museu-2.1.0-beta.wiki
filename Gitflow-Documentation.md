@@ -109,6 +109,10 @@ Pull request to DEVELOP branch generally should be squash.
 
 ## Branches
 
+**Branches Rules:**
+- There are two permanent branches: MAIN (production) and DEVELOP.
+- All branches (except HOTFIX) must be created from DEVELOP or another related branch.
+
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756429136/gitflow-e-museu_glhfyg.png)
 
 **Example:**
@@ -118,11 +122,11 @@ git checkout main
 ```
 
 ```branch
-git checkout -b hotfix/1/fix-example-v1.1
+git checkout -b hotfix/1/fix-example-v1.0.1
 ```
 
 ```branch
-git checkout -b release/1/v1.2
+git checkout -b release/1/v1.1.0
 ```
 
 ```branch
