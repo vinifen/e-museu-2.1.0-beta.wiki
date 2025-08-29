@@ -81,13 +81,13 @@ Pull request to DEVELOP branch generally should be squash.
 **Title Example:**
 
 ```issue_title_example
-[Refactor] User Creation
+Add new user functionality
 ``` 
 
 **Template:**
 
 ```issue_template
-# 📝_Issue_Title
+# 📝 Issue_Title
 
 ### Related PR / Task: #PR_NUMBER_OR_TASK
 <!-- Use: "Related PR / Task: N/A" if no related PR -->
