@@ -1,6 +1,8 @@
 # Gitflow Documentation
 
 ## Types of Changes
+### Description:
+These are the types of changes with their respective emojis that should be used in commits, pull requests, or anything that indicates a type of change.
 
 - ✨ feat: → A new feature or functionality added to the project.
 - 🔧 fix: → A bug fix or error correction in the codebase.
