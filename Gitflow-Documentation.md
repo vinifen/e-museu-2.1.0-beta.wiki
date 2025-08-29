@@ -74,6 +74,7 @@ Pull request to DEVELOP branch generally should be squash.
 - [ ] Removed unnecessary comments, debug statements and dev artifacts
 - [ ] Related issues, labels, and PR links established; PR title OK
 ```
+
 ## Issues
 
 Issues are used to request a task and to report problems or bugs that may exist.
@@ -234,7 +235,7 @@ contact_links:
 
 **Workflow:**
 
-![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756429136/gitflow-e-museu_glhfyg.png)
+![gitflow](https://github.com/vinifen/gitflow-documentation/blob/main/images/gitflow-branches.png)
 
 **Examples:**
 
