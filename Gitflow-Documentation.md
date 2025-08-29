@@ -43,7 +43,7 @@ Pull request to DEVELOP branch generally should be squash.
 **Template:**
 
 
-```pr_template
+```PULL_REQUEST_TEMPLATE.md
 # 🔖_Pull_Request_Title
 
 ### Related Issue: #ISSUE_NUMBER
