@@ -33,7 +33,7 @@ HOTFIX and RELEASE pull requests must include the version that will be updated i
 Pull requests to the MAIN branch must always be done as a normal pull request, without squash or rebase.
 
 
-#### Template:
+- **Template:**
 
 
 ```pr_template
@@ -69,7 +69,7 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 ```
 ## Issues
 
-#### Template:
+- **Template:**
 
 ```issue_template
 # 📝_Issue_Title
@@ -96,7 +96,7 @@ Pull requests to the MAIN branch must always be done as a normal pull request, w
 
 ## Branches
 
-#### Example:
+- **Example:**
 
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
 
