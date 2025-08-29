@@ -122,13 +122,13 @@ assignees: ["dxf"]
 - N/A
 ```
 
-**Task Development Title Example:**
+**Bug Title Example:**
 
 ``` bug_title_example
 [BUG] Add new user functionality
 ``` 
 
-**Bug Template:**
+**Bug Template (2_bug_report.md):**
 
 ```2_bug_report.md
 ---
