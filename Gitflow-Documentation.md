@@ -1,268 +1,340 @@
-## Types of Changes
+# 📋 GitHub Workflow Summary
 
-Commit types with emojis to indicate the purpose of a change in commits, pull requests, or version control history, making it easier to understand the context of each update at a glance.
+**Complete quick reference guide for standardized GitHub development workflows, templates, and conventions.**
 
-**Types:**
+> 📚 **Source Repository**: [vinifen/gitflow-documentation](https://github.com/vinifen/gitflow-documentation)  
+> 🔗 **Get Templates**: Copy templates and configs from the source repository to implement in your project.
 
-- ✨ feat: - A new feature or functionality added to the project.
-- 🔧 fix: - A bug fix or error correction in the codebase.
-- 🎨 style: - Code style changes (formatting, indentation, spacing) with no logic impact.
-- 📖 docs: - Documentation updates (README, comments, guides, API docs).
-- ♻️ refactor: - Code restructuring or cleanup without changing behavior.
-- 🚀 perf: - Code change that improves performance.
-- ⚙️ chore: - Maintenance tasks (dependencies, configs, CI/CD, build scripts).
-- 🏗️ infra: - Infrastructure or environment changes (servers, Docker, pipelines).
-- 🧪 test: - Adding or updating tests to improve coverage and reliability.
-- 📈 enhancement: - Incremental improvements to existing functionality (not a new feature).
-- 🚧 wip: - A temporary commit marking work in progress, not ready for merge.
-- 🔖 release: - Preparation for a new release, including version bump and changelog update.
-- 🔥 hotfix: - An urgent fix, usually applied directly to production; must update version.
+## 🎯 Overview
 
-## Commits
+This guide provides a comprehensive workflow system for GitHub projects, including:
 
-Commits must always be written in English and begin with the task emoji, followed by a space, a colon (:), another space, and a short lowercase message.
+- **3 Issue Templates** (Development Task, Bug Report, Suggestion)
+- **1 Pull Request Template** with comprehensive checklist
+- **Complete Documentation** for branches, commits, issues, PRs, and labels
+- **Emoji-based** commit conventions and change types
+- **Ready-to-use** GitHub templates and configurations
 
-**Example:**
-```commit_example
-git commit -m "✨ feat: example for a feature commit"
+### 🚀 Implementation
+1. **Copy templates** from [vinifen/gitflow-documentation](https://github.com/vinifen/gitflow-documentation)
+2. **Adapt** templates to your project needs
+3. **Follow** the conventions outlined in this guide
+4. **Train** your team on the standardized processes
+
+---
+
+## 🌿 Branch Strategy
+
+### Permanent Branches
+- **MAIN** - Production-ready code
+- **DEVELOP** - Integration branch for new features
+
+### Working Branch Format
+```
+@developer/task-type-issue/short-name
 ```
 
+### Examples
+```bash
+# From your project root:
+git checkout -b @john/feat/123/user-dashboard
+git checkout -b @jane/fix/124/login-validation
+git checkout -b hotfix/125/critical-bug-v1.1
+git checkout -b release/126/v1.2
+```
 
-## Pull Requests
+> 💡 **Note**: Adapt the `@username` format to match your team's preferences. Some teams prefer initials or full names.
 
-HOTFIX and RELEASE pull requests must include the version that will be updated in the commit message.  
-Pull requests to the MAIN branch must always be done as a normal pull request, without squash or rebase.
-Pull request to DEVELOP branch generally should be squash.
+---
 
-**Title Example:**
+## 📝 Commit Convention
 
-```pr_title_example
+### Format
+```
+<emoji> <type>: <description>
+```
+
+### Rules
+- Write in **English**
+- Use **lowercase** for description
+- Keep under **60 characters**
+- Use **imperative mood** (add, fix)
+
+### Examples
+```bash
+git commit -m "✨ feat: add user authentication"
+git commit -m "🔧 fix: resolve login timeout"
+git commit -m "📖 docs: update API documentation"
+git commit -m "♻️ refactor: optimize database queries"
+```
+
+---
+
+## 🏷️ Change Types
+
+| Emoji | Type | Description |
+|-------|------|-------------|
+| ✨ | `feat` | New feature or functionality |
+| 🔧 | `fix` | Bug fix or error correction |
+| 🎨 | `style` | Code style changes (formatting) |
+| 📖 | `docs` | Documentation updates |
+| ♻️ | `refactor` | Code restructuring without behavior change |
+| 🚀 | `perf` | Performance improvements |
+| ⚙️ | `chore` | Maintenance tasks |
+| 🏗️ | `infra` | Infrastructure changes |
+| 🧪 | `test` | Adding or updating tests |
+| 📈 | `enhancement` | Incremental improvements |
+| 🚧 | `wip` | Work in progress |
+| 🔖 | `release` | Release preparation |
+| 🔥 | `hotfix` | Urgent production fixes |
+
+---
+
+## 📋 Issue Templates
+
+### 🛠️ Development Task
+- **Format**: `[TASK: TYPE] Brief description`
+- **Label**: `task`
+- **Use for**: Features, improvements, fixes
+
+### 🐛 Bug Report
+- **Format**: `[BUG] Brief description of the problem`
+- **Label**: `bug`
+- **Use for**: Errors, unexpected behavior
+
+### 💡 Suggestion
+- **Format**: `[SUGGESTION] Brief description of the idea`
+- **Label**: `suggestion`
+- **Use for**: Ideas, enhancement proposals
+
+---
+
+## 🔀 Pull Request Guidelines
+
+### Branch-Specific Rules
+- **MAIN**: Normal merge (no squash/rebase)
+- **DEVELOP**: Typically squashed
+- **HOTFIX/RELEASE**: Include version in commit message
+
+### Title Format
+```
 ✨ feat: example for a feature pull request
 ```
 
-**Template:**
+### Required Sections
+- Related Issue linking
+- Summary of changes
+- Type of change
+- Time spent
+- PR Checklist completion
 
-
-```PULL_REQUEST_TEMPLATE.md
-# 🔖_Pull_Request_Title
-
-### Related Issue: #ISSUE_NUMBER
-<!-- Use: "Related Issue: N/A" if no issue -->
-
-## 🔄 Change Overview
-
-### ✨ Summary of changes:
-<!-- Briefly describe what was done and why, preferably in bullet points -->
-- nothing_to_say
-
-### 🛠 Type of change:
-<!-- Select one or two that apply -->
-- **TYPE**
-
-### ⏳ Time spent:
-- **X HOURS** (approximate)
-
-### 📝 Additional notes:
-<!-- Any extra context, screenshots, or information for the reviewer -->
-- N/A
-
-## ✅ PR Checklist
-- [ ] No sensitive information (passwords, API keys, secrets) exposed
-- [ ] All tests run and pass successfully (unit, e2e, lint, etc.)
-- [ ] Code compiles and runs without errors
-- [ ] Tests and documentation updated or added if applicable
-- [ ] Removed unnecessary comments, debug statements and dev artifacts
-- [ ] Related issues, labels, and PR links established; PR title OK
-```
-
-## Issues
-
-Issues are used to request a task and to report problems or bugs that may exist.
-
-We have two types of issues, one to request tasks and another to report errors/bugs/any problem.
-
-**Task Development Title Example:**
-
-```task_development_title_example
-[TASK: FEAT] Add new user functionality
-``` 
-
-**Task Development Template (1_development_task.md):**
-
-```1_development_task.md
----
-name: "🛠️ Development Task"
-about: "Template for requesting a development task, feature, improvement, fix, etc."
-title: "[task: type] "
-labels: ["task"]
-assignees: ["dxf"]
 ---
 
-# 🛠️ Issue_Title
+## 🏷️ Labels & Colors
 
-### ✨ Description / Context:
-<!-- Any details, context, or notes to help understand the work -->
-- nothing_to_say
+### Core Labels (Auto-applied)
+- `task` - Development work (`#0052CC` - Blue)
+- `bug` - Problem reports (`#D73A49` - Red)
+- `suggestion` - Ideas (`#FFD700` - Yellow)
 
-### 🛠 Type of task:
-<!-- Select one or two that apply -->
-- **feat**
+### Additional Labels (Manual)
+- `documentation` - Docs (`#0075CA` - Blue)
+- `test` - Testing (`#1D76DB` - Blue)
+- `fix` - Bug fixes (`#D73A49` - Red)
+- `hotfix` - Urgent fixes (`#FF0000` - Red)
+- `infrastructure` - Infra (`#FF8C00` - Orange)
+- `refactoring` - Code cleanup (`#FBCA04` - Yellow)
 
-### 🛠 Implementation / Steps:
-<!-- For bugs: steps to reproduce; for features/refactors: hints or guidance -->
-- nothing_to_say
+### Color Scheme
+- **Red** - Critical issues (bugs, fixes, hotfixes)
+- **Blue** - Development work (tasks, docs, tests)
+- **Yellow/Orange** - Improvements (suggestions, refactoring, infrastructure)
 
-### ⏳ Estimated Time:
-- **X HOURS** (approximate)
-
-### 📝 Additional Notes:
-- N/A
-
-### 🔗 Related: 
-<!-- List other issues or PRs that are dependencies of this task -->
-- N/A
-```
-
-**Bug Title Example:**
-
-``` bug_title_example
-[BUG] Add new user functionality
-``` 
-
-**Bug Template (2_bug_report.md):**
-
-```2_bug_report.md
----
-name: "🐛 Bug Report"
-about: "Template for reporting problems or bugs found"
-title: "[bug] "
-labels: ["bug"]
-assignees: ["dxf"]
 ---
 
-# 🐛 Issue_Title
+## 🚀 Quick Workflow Examples
 
-### ✨ Description / Context:
-<!-- A clear and concise description of what the bug is -->
-- nothing_to_say
-
-### 🛠 Steps to Reproduce:
-<!-- Steps to reproduce the behavior -->
-- nothing_to_say
-
-### ✅ Expected Behavior:
-<!-- A clear and concise description of what you expected to happen -->
-- nothing_to_say
-
-### ❌ Actual Behavior:
-<!-- A clear and concise description of what actually happened -->
-- nothing_to_say
-
-### 🌍 Environment:
-<!-- Please complete the following information -->
-- **OS**: [e.g. Windows, macOS, Linux, or N/A if not applicable]
-- **Browser**: [e.g. Chrome, Safari, Firefox, or N/A if not applicable]
-- **Version**: [e.g. 22, or N/A if unknown]
-
-### 📝 Additional Notes:
-- N/A
-
-### 🔗 Related: 
-<!-- List other issues or PRs that are dependencies of this task -->
-- N/A
-```
-
-**Suggestion Title:**
-
-```suggestion_title:
-[SUGGESTION] A suggestion example
-```
-
-**Suggestion Template:**
-
-```3_suggestion.md
----
-name: "💡 Suggestion"
-about: "Template for sharing ideas or suggestions for improvement"
-title: "[suggestion] "
-labels: ["suggestion"]
-assignees: []
----
-
-# 💡 Issue_Title
-
-### ✨ Description / Context:
-<!-- Any details, context, or notes to help understand the suggestion -->
-- nothing_to_say
-
-### 🎯 Why is this useful:
-<!-- Explain why this would be helpful or beneficial -->
-- nothing_to_say
-
-### 📝 Additional Notes:
-- N/A
-
-### 🔗 Related: 
-<!-- List other issues or PRs that are dependencies of this task -->
-- N/A
-```
-**Config Template:**
-
-```config.yml
-blank_issues_enabled: false
-contact_links:
-  - name: 📚 Documentation
-    url: https://github.com/vinifen/issue-test/wiki
-    about: Check the documentation for help
-```
-
-## Branches
-
-**Branches Rules:**
-- There are two permanent branches: MAIN (production) and DEVELOP.
-- All branches (except HOTFIX) must be created from DEVELOP or another related branch.
-- DEVELOP must always be up to date with MAIN (production) and may stay ahead, since new features are developed there.
-
-**Working branches (created from DEVELOP or a related branch):**
-- Must include: developer’s @, task type, issue number (if applicable), and a short descriptive name.
-- Format: ``@developer/task-type-issue/short-name``
-- Should be deleted after merging when the developer is comfortable.
-
-**RELEASE and HOTFIX branches:**
-- Do not require the developer’s @.
-- Must include: task type, issue number, branch name, and the version being released.
-- Should be deleted after merging when the developer is comfortable.
-
-**Workflow:**
-
-![gitflow](https://github.com/vinifen/gitflow-documentation/blob/main/images/gitflow-branches.png)
-
-**Examples:**
-
-```branch
-git checkout main
-```
-
-```branch
-git checkout -b hotfix/1/fix-example-v1.1
-```
-
-```branch
-git checkout -b release/1/v1.2
-```
-
-```branch
+### Feature Development
+```bash
+# 1. Create issue: [TASK: FEAT] Add user dashboard
+# 2. Create branch
 git checkout develop
+git checkout -b @john/feat/123/user-dashboard
+
+# 3. Work and commit
+git commit -m "✨ feat: add dashboard layout"
+git commit -m "✨ feat: implement user stats"
+
+# 4. Create PR: ✨ feat: add user dashboard
+# 5. Link to issue #123
 ```
 
-```branch
-git checkout -b @vinifen/feat/2/create-example
+### Bug Fix
+```bash
+# 1. Create issue: [BUG] Login validation error
+# 2. Create branch
+git checkout -b @jane/fix/124/login-validation
+
+# 3. Fix and commit
+git commit -m "🔧 fix: resolve login form validation"
+
+# 4. Create PR: 🔧 fix: resolve login validation
 ```
 
-```branch
-git checkout -b @vinifen/fix/3/fix-example
+### Hotfix
+```bash
+# 1. Create branch from main
+git checkout main
+git checkout -b hotfix/125/critical-security-v1.1.1
+
+# 2. Fix and commit (include version)
+git commit -m "🔥 hotfix: patch security vulnerability v1.1.1"
+
+# 3. PR to main, then merge back to develop
 ```
 
+---
 
+## 📖 Template Files & Setup
 
+### 🗂️ Required Files Structure
+```
+.github/
+├── ISSUE_TEMPLATE/
+│   ├── 1_development_task.md
+│   ├── 2_bug_report.md
+│   ├── 3_suggestion.md
+│   └── config.yml
+└── PULL_REQUEST_TEMPLATE.md
+```
 
+### 📥 Getting Started
+1. **Download templates** from [vinifen/gitflow-documentation](https://github.com/vinifen/gitflow-documentation)
+2. **Copy `.github` folder** to your repository root
+3. **Customize** assignees and labels in templates
+4. **Update** config.yml with your project links
+5. **Set up labels** using the provided CLI commands
+
+### 🔧 Template Customization
+- **Assignees**: Update `assignees: ["your-username"]` in template headers
+- **Labels**: Modify or add custom labels in template metadata
+- **Contact Links**: Update `config.yml` with project-specific help resources
+- **Descriptions**: Adapt template descriptions to match your project context
+
+---
+
+## 📖 Documentation Links
+
+### 📚 Full Documentation (Source Repository)
+- [🌿 Branches](https://github.com/vinifen/gitflow-documentation/blob/main/docs/BRANCHES.md) - Branch strategy and naming
+- [📝 Commits](https://github.com/vinifen/gitflow-documentation/blob/main/docs/COMMITS.md) - Commit message standards
+- [📋 Issues](https://github.com/vinifen/gitflow-documentation/blob/main/docs/ISSUES.md) - Issue templates and lifecycle
+- [🔀 Pull Requests](https://github.com/vinifen/gitflow-documentation/blob/main/docs/PULL-REQUESTS.md) - PR process and guidelines
+- [🏷️ Change Types](https://github.com/vinifen/gitflow-documentation/blob/main/docs/TYPES-CHANGES.md) - Semantic change classification
+- [🏷️ Labels](https://github.com/vinifen/gitflow-documentation/blob/main/docs/NEW-LABELS.md) - Repository labels and colors
+
+### 🛠️ Setup Resources
+- [GitHub Templates Documentation](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests)
+- [GitHub CLI Installation](https://cli.github.com/)
+- [Conventional Commits](https://www.conventionalcommits.org/)
+- [GitFlow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+
+---
+
+## ✅ Best Practices Checklist
+
+### Issues
+- [ ] Use correct title format: `[TYPE] Description`
+- [ ] Fill all template sections completely
+- [ ] Replace placeholders with real information
+- [ ] Apply appropriate labels
+- [ ] Link related issues/PRs
+
+### Commits
+- [ ] Use emoji + type format
+- [ ] Write in English, lowercase description
+- [ ] Keep under 60 characters
+- [ ] Use imperative mood
+
+### Pull Requests
+- [ ] Link to related issue
+- [ ] Fill complete PR template
+- [ ] Apply matching labels
+- [ ] Complete all checklist items
+- [ ] Include time spent
+
+### Branches
+- [ ] Use correct naming format
+- [ ] Create from appropriate base branch
+- [ ] Delete after successful merge
+- [ ] Include version for releases/hotfixes
+
+### 🏷️ Setting Up Labels
+
+**Using GitHub CLI** (recommended):
+```bash
+# Core issue labels
+gh label create "task" --description "Work item or development task" --color "0052CC"
+gh label create "suggestion" --description "Proposal or idea for improvement" --color "FFD700" 
+gh label create "bug" --description "Problem or unexpected behavior" --color "D73A49"
+
+# Additional labels
+gh label create "documentation" --description "Documentation improvements" --color "0075CA"
+gh label create "test" --description "Testing related changes" --color "1D76DB"
+gh label create "fix" --description "Bug fixes and patches" --color "D73A49"
+gh label create "hotfix" --description "Urgent production fixes" --color "FF0000"
+gh label create "infrastructure" --description "Infrastructure tasks" --color "FF8C00"
+gh label create "refactoring" --description "Code restructuring" --color "FBCA04"
+```
+
+**Using GitHub Web Interface**:
+1. Go to your repository → **Issues** → **Labels**
+2. Click **New label**
+3. Add name, description, and color from the table above
+
+---
+
+## 💡 Adaptation Tips
+
+### For Your Team
+- **Customize branch naming** to match your team structure
+- **Adjust time estimates** in templates based on your project scale
+- **Add project-specific sections** to templates if needed
+- **Create additional labels** for your workflow needs
+
+### For Your Project
+- **Update examples** to use your project context
+- **Modify commit types** if you need project-specific categories
+- **Adapt PR checklist** to include your specific requirements
+- **Set up automation** with GitHub Actions to enforce conventions
+
+---
+
+## 🤝 Contributing & Support
+
+### 📝 Improvements
+Found an issue or have a suggestion for these workflows? 
+- **Report issues**: [Create an issue](https://github.com/vinifen/gitflow-documentation/issues)
+- **Suggest improvements**: [Submit suggestions](https://github.com/vinifen/gitflow-documentation/issues)
+- **Contribute**: [Submit a pull request](https://github.com/vinifen/gitflow-documentation/pulls)
+
+### 📞 Getting Help
+- **Documentation**: Check the [full documentation](https://github.com/vinifen/gitflow-documentation)
+- **Examples**: See real-world usage in the source repository
+- **Community**: Open discussions in the repository
+
+---
+
+## 📄 License & Attribution
+
+This workflow system is provided by [vinifen/gitflow-documentation](https://github.com/vinifen/gitflow-documentation) under the MIT License.
+
+**When using these workflows:**
+- ✅ **Free to use** and adapt for any project
+- ✅ **No attribution required** but appreciated
+- ✅ **Modify** templates and processes as needed
+- ✅ **Share improvements** back to the community
+
+---
+
+*This summary consolidates all workflow documentation from [vinifen/gitflow-documentation](https://github.com/vinifen/gitflow-documentation). For the most up-to-date information and detailed documentation, visit the source repository.*
