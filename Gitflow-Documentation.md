@@ -83,7 +83,7 @@ We have two types of issues, one to request tasks and another to report errors/b
 **Task Development Title Example:**
 
 ```issue_title_example
-Add new user functionality
+[TASK: FEAT] Add new user functionality
 ``` 
 
 **Task Development Template (1_development_task.md):**
