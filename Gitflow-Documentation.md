@@ -205,7 +205,15 @@ assignees: []
 <!-- List other issues or PRs that are dependencies of this task -->
 - N/A
 ```
+**Config Template:**
 
+```config.yml
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Documentation
+    url: https://github.com/vinifen/issue-test/wiki
+    about: Check the documentation for help
+```
 
 ## Branches
 
