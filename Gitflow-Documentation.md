@@ -1,5 +1,3 @@
-# Gitflow Documentation
-
 ## Types of Changes
 
 Commit types with emojis to indicate the purpose of a change in commits, pull requests, or version control history, making it easier to understand the context of each update at a glance.
