@@ -100,9 +100,9 @@ Pull request to DEVELOP branch generally should be squash.
 
 ## Branches
 
-**example:**
-
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
+
+**example:**
 
 ```branch
 git checkout main
