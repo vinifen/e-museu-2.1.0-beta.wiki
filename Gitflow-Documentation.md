@@ -3,6 +3,7 @@
 Commit types with emojis to indicate the purpose of a change in commits, pull requests, or version control history, making it easier to understand the context of each update at a glance.
 
 **Types:**
+
 - ✨ feat: - A new feature or functionality added to the project.
 - 🔧 fix: - A bug fix or error correction in the codebase.
 - 🎨 style: - Code style changes (formatting, indentation, spacing) with no logic impact.
@@ -38,7 +39,7 @@ Pull request to DEVELOP branch generally should be squash.
 ✨ feat: example for a feature pull request
 ```
 
-**template:**
+**Template:**
 
 
 ```pr_template
@@ -74,7 +75,7 @@ Pull request to DEVELOP branch generally should be squash.
 ```
 ## Issues
 
-**template:**
+**Template:**
 
 ```issue_template
 # 📝_Issue_Title
@@ -103,7 +104,7 @@ Pull request to DEVELOP branch generally should be squash.
 
 ![gitflow](https://res.cloudinary.com/dqafdlj0c/image/upload/v1756407656/gitflow-myversion_s8xhly.png)
 
-**example:**
+**Example:**
 
 ```branch
 git checkout main
