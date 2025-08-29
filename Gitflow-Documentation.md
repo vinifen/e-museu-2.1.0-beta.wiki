@@ -88,19 +88,26 @@ We have two types of issues, one to request tasks and another to report errors/b
 Add new user functionality
 ``` 
 
-**Template:**
+**Task Development Template (1_development_task.md):**
 
-```issue_template
-# 📝 Issue_Title
+```1_development_task.md
+---
+name: "🛠️ Development Task"
+about: "Template for requesting a development task, feature, improvement, fix, etc."
+title: "[task: type] "
+labels: ["task"]
+assignees: ["dxf"]
+---
 
-### Related PR / Task: #PR_NUMBER_OR_TASK
-<!-- Use: "Related PR / Task: N/A" if no related PR -->
-
-## 🔄 Overview
+# 🛠️ Issue_Title
 
 ### ✨ Description / Context:
 <!-- Any details, context, or notes to help understand the work -->
 - nothing_to_say
+
+### 🛠 Type of task:
+<!-- Select one or two that apply -->
+- **feat**
 
 ### 🛠 Implementation / Steps:
 <!-- For bugs: steps to reproduce; for features/refactors: hints or guidance -->
@@ -111,7 +118,13 @@ Add new user functionality
 
 ### 📝 Additional Notes:
 - N/A
+
+### 🔗 Related: 
+<!-- List other issues or PRs that are dependencies of this task -->
+- N/A
 ```
+
+
 
 ## Branches
 
