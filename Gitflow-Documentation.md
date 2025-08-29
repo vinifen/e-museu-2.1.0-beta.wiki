@@ -171,11 +171,15 @@ assignees: ["dxf"]
 - N/A
 ```
 
-```Suggestion Title:
+**Suggestion Title**
+
+```suggestion_title:
 [SUGGESTION] A suggestion example
 ```
 
-```Suggestion Template:
+**Suggestion Template:**
+
+```3_suggestion.md
 ---
 name: "💡 Suggestion"
 about: "Template for sharing ideas or suggestions for improvement"
