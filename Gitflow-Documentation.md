@@ -82,13 +82,12 @@ We have two types of issues, one to request tasks and another to report errors/b
 
 
 
-**Title Example:**
+**Task Development Template (1_development_task.md):**
 
+- title:
 ```issue_title_example
 Add new user functionality
 ``` 
-
-**Task Development Template (1_development_task.md):**
 
 ```1_development_task.md
 ---
